@@ -4,10 +4,21 @@ Android developer porting games, emulators and tools to Valve's Steam Frame. Eve
 
 ## Emulators
 
-- [Azahar VR](https://github.com/simplysanatori/AzaharVR) (3DS, DS, GBA and GB/GBC games in VR; Steam Frame, Quest, XR Elite and PC VR) - my fork of [Azahar](https://github.com/azahar-emu/azahar) with CitraVR's VR modes, a redesigned VR menu, and in-app mods, cheats and texture packs
-- [Baiji VR Plus](https://github.com/simplysanatori/BaijiVRPlus) (GC and Wii games in VR; Steam Frame; beta) - my fork of [Baiji](https://github.com/thejerf/baijiSteamVR) with a custom VR menu, in-app mods, cheats and texture packs, and game-specific fixes
+- [Azahar VR](https://github.com/simplysanatori/AzaharVR) (3DS, DS, GBA and GB/GBC games in VR; Steam Frame, Quest, XR Elite and PC VR) - my fork of [Azahar](https://github.com/azahar-emu/azahar) with CitraVR's VR modes
+  - Material VR menu with global and per-game settings
+  - In-app mod, cheat and texture pack downloader
+    - CTGP-7 (Mario Kart 7) and Angel's Aim (a 6DoF Kid Icarus: Uprising mod)
+  - Layer Depth: stereoscopic 3D for DS, GBA and GB/GBC games
+  - A second screen for GBA and Pokémon games, from gba-ds and PokeDaisy
+- [Baiji VR Plus](https://github.com/simplysanatori/BaijiVRPlus) (GC and Wii games in VR; Steam Frame; beta) - my fork of [Baiji](https://github.com/thejerf/baijiSteamVR)
+  - Custom VR menu with global and per-game settings
+  - In-app mod, cheat and texture pack downloader
+    - Mario Kart Wii mods (Retro Rewind, Deluxe X) in the next release
+  - Lua VR patches from DolphinVR Redux (Metroid Prime, Zelda, Wii Sports and more)
 
 ## VR Ports
+
+All in 6DoF VR.
 
 ### Steam Frame and PC VR
 
@@ -25,7 +36,7 @@ Android developer porting games, emulators and tools to Valve's Steam Frame. Eve
 
 - [Moonlight XR for Frame](https://github.com/simplysanatori/moonlight-xr-steam-frame) (stream games and your desktop from your PC to a virtual screen)
 - [Frametanium Plus](https://github.com/simplysanatori/FrametaniumPlus) (Obtainium for the Steam Frame)
-- [FramePassthrough](https://github.com/simplysanatori/FramePassthrough) (passthrough shortcuts for the Arcturus RGB camera, using the thumbsticks)
+- [FramePassthrough](https://github.com/simplysanatori/FramePassthrough) (passthrough shortcuts for the Arcturus RGB camera)
 
 ## Game Fixes and Mods
 
@@ -35,7 +46,7 @@ Android developer porting games, emulators and tools to Valve's Steam Frame. Eve
 
 ## How I work
 
-I start every project and use AI (Claude) to speed up development. I write, review and fix code by hand all the way through, keep the AI's work checked and reined in, and aim to keep every port as lightweight as possible. I test each one on my own Steam Frame.
+These are all my own projects. I use LLMs to speed up development and for menial work, and I write, review and fix the code by hand. I aim to keep every port as lightweight as possible. I test every release on my own Steam Frame, with emulated runs for edge cases and smoke tests.
 
 ## Support
 
