@@ -1,19 +1,32 @@
 # Hi, I'm Sana
 
-Android developer porting things to Valve's Steam Frame: VR games, streaming clients, the odd tool. Most of the newer ports run natively in the Frame's own SteamVR, with no Lepton, APK or PC needed.
+Android developer porting games, emulators and tools to Valve's Steam Frame. Everything here runs natively on the Frame, with no Lepton needed.
 
-## Projects
+## Emulators
 
-- [GalaxyFrame](https://github.com/simplysanatori/GalaxyFrame): Super Mario Galaxy in VR, native on the Frame.
-- [PrimedFrame](https://github.com/simplysanatori/PrimedFrame): Metroid Prime in VR, native on the Frame.
-- [OpenFrame](https://github.com/simplysanatori/OpenFrame): Halo: Combat Evolved in VR, native on the Frame.
-- [LegendFrame](https://github.com/simplysanatori/LegendFrame): Tomb Raider: Legend in VR on the Frame.
-- [KartFrame](https://github.com/simplysanatori/KartFrame): Mario Kart Wii VR on the Frame at 90 Hz.
-- [AwakeningFrame](https://github.com/simplysanatori/AwakeningFrame): The Legend of Zelda: Link's Awakening as a VR tabletop diorama, native on the Frame. Pre-release.
-- [Azahar VR](https://github.com/simplysanatori/AzaharVR): the Azahar emulator (3DS, NDS and GBA) with CitraVR's immersive VR modes, native on the Frame.
-- [Baiji VR](https://github.com/simplysanatori/BaijiVR): my fork of [Baiji](https://github.com/thejerf/baijiSteamVR), a Dolphin VR emulator (GameCube and Wii), native on the Frame. Beta.
-- [Moonlight XR for Frame](https://github.com/simplysanatori/moonlight-xr-steam-frame): stream games and your desktop from your PC to a virtual screen.
-- [FramePassthrough](https://github.com/simplysanatori/FramePassthrough): passthrough shortcuts on the thumbsticks.
+- [Azahar VR](https://github.com/simplysanatori/AzaharVR) (3DS, DS, GBA and GB/GBC games in VR: Steam Frame, Quest, XR Elite and PC VR)
+- [Baiji VR Plus](https://github.com/simplysanatori/BaijiVRPlus) (GameCube and Wii games in VR on the Steam Frame: my fork of [Baiji](https://github.com/thejerf/baijiSteamVR), with extra features. Beta)
+
+## VR Ports
+
+- [AwakeningFrame](https://github.com/simplysanatori/AwakeningFrame) (Link's Awakening as a VR tabletop diorama: Steam Frame and PC VR. Pre-release)
+- [OpenFrame](https://github.com/simplysanatori/OpenFrame) (Halo: Combat Evolved in VR: Steam Frame)
+- [PrimedFrame](https://github.com/simplysanatori/PrimedFrame) (Metroid Prime in VR: Steam Frame)
+- [KartFrame](https://github.com/simplysanatori/KartFrame) (Mario Kart Wii in VR at 90 Hz: Steam Frame)
+- [GalaxyFrame](https://github.com/simplysanatori/GalaxyFrame) (Super Mario Galaxy in VR: Steam Frame)
+- [LegendFrame](https://github.com/simplysanatori/LegendFrame) (Tomb Raider: Legend in VR: Steam Frame)
+
+## Steam Frame Apps and Utilities
+
+- [Moonlight XR for Frame](https://github.com/simplysanatori/moonlight-xr-steam-frame) (stream games and your desktop from your PC to a virtual screen)
+- [Frametanium Plus](https://github.com/simplysanatori/FrametaniumPlus) (Obtainium for the Steam Frame: installs apps and keeps them updated)
+- [FramePassthrough](https://github.com/simplysanatori/FramePassthrough) (passthrough shortcuts on the thumbsticks)
+
+## Game Fixes and Mods
+
+- [3DS Game Fixes](https://github.com/simplysanatori/3ds-game-fixes) (mods, HD texture packs, cheats and fixes; Azahar VR downloads from it)
+- [GameCube and Wii Game Fixes](https://github.com/simplysanatori/gc-wii-game-fixes) (mods, texture packs, widescreen patches, cheats and fixes; Baiji VR Plus downloads from it)
+- [DS and GBA Game Fixes](https://github.com/simplysanatori/ds-gba-game-fixes) (mods, texture packs, cheats and fixes for DS, GBA and Game Boy games; nothing here yet)
 
 ## How I work
 
