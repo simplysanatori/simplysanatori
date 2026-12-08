@@ -10,7 +10,7 @@ Android developer porting games, emulators and tools to Valve's Steam Frame. Eve
     - CTGP-7 (Mario Kart 7) and Angel's Aim (a 6DoF Kid Icarus: Uprising mod)
   - Layer Depth: stereoscopic 3D for DS, GBA and GB/GBC games
   - A second screen for GBA and Pokémon games, from gba-ds and PokeDaisy
-- [Baiji VR Plus](https://github.com/simplysanatori/BaijiVRPlus) (GC and Wii games in VR; Steam Frame; beta) - my fork of [Baiji](https://github.com/thejerf/baijiSteamVR)
+- [Boto VR](https://github.com/simplysanatori/BotoVR) (GC and Wii games in VR; Steam Frame; beta)
   - Custom VR menu with global and per-game settings
   - In-app mod, cheat and texture pack downloader
     - Mario Kart Wii mods (Retro Rewind, Deluxe X) in the next release
@@ -41,7 +41,7 @@ All in 6DoF VR.
 ## Game Fixes and Mods
 
 - [3DS Game Fixes](https://github.com/simplysanatori/3ds-game-fixes) (mods, HD texture packs, cheats and fixes; Azahar VR downloads from it)
-- [GameCube and Wii Game Fixes](https://github.com/simplysanatori/gc-wii-game-fixes) (mods, texture packs, widescreen patches, cheats and fixes; Baiji VR Plus downloads from it)
+- [GameCube and Wii Game Fixes](https://github.com/simplysanatori/gc-wii-game-fixes) (mods, texture packs, widescreen patches, cheats and fixes; Boto VR downloads from it)
 - [DS and GBA Game Fixes](https://github.com/simplysanatori/ds-gba-game-fixes) (mods, texture packs, cheats and fixes; Azahar VR downloads from it)
 
 ## How I work
