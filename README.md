@@ -10,7 +10,7 @@ Android developer porting games, emulators and tools to Valve's Steam Frame. Eve
     - CTGP-7 (Mario Kart 7) and Angel's Aim (a 6DoF Kid Icarus: Uprising mod)
   - Layer Depth: stereoscopic 3D for DS, GBA and GB/GBC games
   - A second screen for GBA and Pokémon games, from gba-ds and PokeDaisy
-- [Boto VR](https://github.com/simplysanatori/BotoVR) (GC and Wii games in VR; Steam Frame; beta)
+- [Boto VR](https://github.com/simplysanatori/BotoVR) (GC and Wii games in VR; Steam Frame, Quest, XR Elite and PC VR; beta)
   - Custom VR menu with global and per-game settings
   - In-app mod, cheat and texture pack downloader
     - Mario Kart Wii mods (Retro Rewind, Deluxe X) in the next release
